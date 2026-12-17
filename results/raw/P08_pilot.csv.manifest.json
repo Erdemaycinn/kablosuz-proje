@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "project_id": "P08",
+  "status": "complete",
+  "matrix_sha256": "d5bea05cfa0d258d12b2537a9f9ebbdaed1a0a03840d03e2024997044f19ee6f",
+  "calibration_sha256": "2ade82ba4d140b29420e40c0120e5c2147c1af02e9986d8db52227fdb86a0053",
+  "starter_sha256": "63eff9affb05b3c956751c76cbdaa0e7f3a229d8f52d3a661ec36f3459da6421",
+  "calibration_id": "class_calibration_v2",
+  "run_count": 2,
+  "output_sha256": "c0534bf3d247abab6310c8b707874092cd5d8f255bf56388fcaf598d0d441ff2",
+  "note": "Record ns-3/compiler/OS commit in student report; manifest is not a scientific-model validation."
+}

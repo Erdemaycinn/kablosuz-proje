@@ -1,0 +1,24 @@
+{
+  "schema_version": "coursework-2.0",
+  "transfer_id": "transfer_24_to_5ghz_v2",
+  "status": "APPROVED_FOR_TEACHING_ONLY",
+  "source_calibration_id": "class_calibration_v2",
+  "source_bands_ghz": "mixed (2.4, 5.0, unknown)",
+  "target_band_ghz": 5,
+  "policy": "pooled_n_same_across_bands_with_per_band_friis",
+  "assumption": "The five-group pooled n is treated as a common effective slope at both bands; no measured conversion of n",
+  "reference_distance_m": 1,
+  "reference_loss_2p4_db": 40.052008,
+  "reference_loss_target_db": 46.427183,
+  "reference_loss_delta_db": 6.375175,
+  "n_5_p0": 2,
+  "n_5_p1": 0.48906,
+  "n_5_p2_group_q1": 0.32142,
+  "n_5_p3_group_q3": 1.650886,
+  "disclosure": [
+    "This pooled model includes one 5GHz dBm group and one 5GHz percent-proxy group",
+    "Not all five records share the same AP, band or receiver",
+    "Frequency effect is the Friis reference difference only; n cross-band equality is a teaching assumption",
+    "P0/P1 differences can be exaggerated because proxy-based group slopes are small"
+  ]
+}

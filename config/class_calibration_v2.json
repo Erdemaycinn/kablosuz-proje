@@ -1,0 +1,38 @@
+{
+  "schema_version": "coursework-2.0",
+  "calibration_id": "class_calibration_v2",
+  "status": "APPROVED_FOR_TEACHING_ONLY",
+  "data_origin": "five_group_mixed_band_proxy_and_direct_dbm",
+  "band_ghz": "mixed",
+  "unit_count": 5,
+  "source_group_ids": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05"
+  ],
+  "sample_count_total": 125,
+  "samples_per_group": 25,
+  "n_textbook": 2,
+  "n_median": 0.48906,
+  "n_q1": 0.32142,
+  "n_q3": 1.650886,
+  "n_iqr": 1.329466,
+  "aggregation": "Median / Excel QUARTILE.INC of five equally weighted group-level slopes",
+  "n_model_semantics": "Classroom teaching estimate with mixed 2.4/5GHz and proxy RSSI; not one-band empirical calibration",
+  "reference_distance_m": 1,
+  "reference_loss_db": 40.052008,
+  "reference_loss_db_semantics": "Compatibility-only 2.4 GHz 1m Friis value; ns-3 scenarios must select band-specific Friis",
+  "reference_loss_method": "band-specific 1m Friis (do not use fitted RSSI intercept)",
+  "percent_proxy_formula": "-100 + signal_percent/2 (dBm), assumption for data with undefined % origin",
+  "percent_group_count": 3,
+  "direct_dbm_group_count": 2,
+  "original_named_template_accepted_as_group": "G05: Week02_RSSI_Measurements_Template.csv; confirmed actual group by instructor",
+  "data_quality_notes": [
+    "G01 missing band; G02 changing BSSID; G03 low R2; G04 12 m channel switch; G05 filename Template but user-confirmed submission",
+    "Group-level n values include all 25 records per group; no outlier exclusion; R2 reported separately"
+  ],
+  "not_a_measured_5ghz_field_calibration": true,
+  "previous_version": "class_calibration_v1 was single-group teaching scenario; superseded without deleting history"
+}

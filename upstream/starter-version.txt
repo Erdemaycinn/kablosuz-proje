@@ -1,0 +1,7 @@
+upstream_repo: https://github.com/ifs5/btu-wireless-calibrated-ns3
+upstream_commit: a4dd4e1
+ns3_version: ns-3.48
+calibration_id: class_calibration_v2
+calibration_sha256: 2ade82ba4d140b29420e40c0120e5c2147c1af02e9986d8db52227fdb86a0053
+transfer_policy_id: transfer_24_to_5ghz_v2
+transfer_sha256: 5828d1765ffc1995a154dbd723518772d79d6d9765df4afda8b2defb1ad8efa7

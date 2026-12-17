@@ -1,0 +1,10 @@
+{
+  "schema_version": "coursework-2.0",
+  "status": "approved_for_coursework_v2",
+  "calibration_id": "class_calibration_v2",
+  "sha256": "2ade82ba4d140b29420e40c0120e5c2147c1af02e9986d8db52227fdb86a0053",
+  "transfer_policy_id": "transfer_24_to_5ghz_v2",
+  "transfer_sha256": "5828d1765ffc1995a154dbd723518772d79d6d9765df4afda8b2defb1ad8efa7",
+  "usage_scope": "only_instructor_approved_coursework_five_group_mixed_band_same_n",
+  "note": "Integrity lock, not scientific validation of physical environment."
+}

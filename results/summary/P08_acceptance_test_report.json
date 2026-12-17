@@ -1,0 +1,95 @@
+{
+  "positive_tests": {
+    "core_per_sta_consistency": {
+      "ap_positions": {
+        "center": [
+          10.0,
+          6.0,
+          1.5
+        ],
+        "corner": [
+          0.5,
+          0.5,
+          1.5
+        ],
+        "edge": [
+          10.0,
+          0.5,
+          1.5
+        ]
+      },
+      "n_sta": 16,
+      "runs_checked": 30,
+      "max_tput_abs_err_mbps": 2.0000000020559128e-06,
+      "max_pdr_abs_err_pct": 4.839174181370254e-07,
+      "max_jain_abs_err": 4.7185640938973705e-07
+    },
+    "starter_vs_instrumented_exact_match": {
+      "runs_compared": 30,
+      "max_kpi_abs_diff": 0.0,
+      "status": "PASS"
+    },
+    "bonus_clustered_consistency": {
+      "ap_positions": {
+        "center": [
+          10.0,
+          6.0,
+          1.5
+        ],
+        "corner": [
+          0.5,
+          0.5,
+          1.5
+        ],
+        "edge": [
+          10.0,
+          0.5,
+          1.5
+        ]
+      },
+      "n_sta": 16,
+      "runs_checked": 30,
+      "max_tput_abs_err_mbps": 2.0000000020559128e-06,
+      "max_pdr_abs_err_pct": 4.935189537036422e-07,
+      "max_jain_abs_err": 4.862995409693482e-07
+    }
+  },
+  "negative_boundary_tests": [
+    {
+      "test": "invalid_apPlacement",
+      "args": "--topology=room --apPlacement=roof",
+      "returncode": 250,
+      "rejected": true,
+      "stderr_excerpt": "terminate called without an active exception"
+    },
+    {
+      "test": "invalid_staPattern",
+      "args": "--topology=room --staPattern=random_invalid",
+      "returncode": 250,
+      "rejected": true,
+      "stderr_excerpt": "terminate called without an active exception"
+    },
+    {
+      "test": "boundary_zero_nSta",
+      "args": "--topology=room --nSta=0",
+      "returncode": 250,
+      "rejected": true,
+      "stderr_excerpt": "terminate called without an active exception"
+    },
+    {
+      "test": "corrupted_missing_sta_row",
+      "rejected": true,
+      "reason": "Expected 480 per-STA rows, got 479"
+    },
+    {
+      "test": "corrupted_throughput_sum_mismatch",
+      "rejected": true,
+      "reason": "Key ('apPlacement-center-P0', '1'): per-STA sum 33.701148 != aggregate 32.701149"
+    },
+    {
+      "test": "corrupted_duplicate_ap_positions",
+      "rejected": true,
+      "reason": "Three AP placements must be strictly distinct, got {(10.0, 6.0, 1.5)}"
+    }
+  ]
+}

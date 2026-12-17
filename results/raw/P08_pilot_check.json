@@ -1,0 +1,12 @@
+{
+  "status": "pilot_pass",
+  "project": "P08",
+  "calibration_id": "class_calibration_v2",
+  "scenarios": [
+    "apPlacement-center-P0",
+    "apPlacement-center-P1"
+  ],
+  "runs": 2,
+  "csv": "/home/zap/Projects/kablosuz/starter-repo/results/P08_pilot.csv",
+  "manifest": "/home/zap/Projects/kablosuz/starter-repo/results/P08_pilot.csv.manifest.json"
+}
